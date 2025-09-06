@@ -1,0 +1,7 @@
+{
+  "aliases": {
+    "lune": "~/.lune/.typedefs/0.10.1/",
+    "modules": "./modules",
+    "Storage": "./Storage"
+  }
+}

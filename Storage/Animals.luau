@@ -1,0 +1,3 @@
+local Animals = {}
+
+return Animals
